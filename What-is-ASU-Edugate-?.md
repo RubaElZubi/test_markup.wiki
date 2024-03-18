@@ -1,0 +1,1 @@
+Edugate is an educational platform that is owned by Applied Science private University, where students and teachers can interact by sending homeworks, uploading class material and so on.
